@@ -6,7 +6,7 @@
   users.users."shub39" = {
     shell = pkgs.zsh;
     isNormalUser = true;
-    description = "67";
+    description = "shub39";
     extraGroups = [
       "networkmanager"
       "wheel"
