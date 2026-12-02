@@ -1,4 +1,4 @@
-{ config, lib, ... }:
+{ config, lib, pkgs, ... }:
 
 {
   config = lib.mkIf config.my.laptop.enable {
@@ -9,6 +9,21 @@
     services.upower.enable = true;
     services.thermald.enable = true;
     zramSwap.enable = true;
+
+    hardware.graphics = {
+      enable = true;
+      extraPackages = with pkgs; [
+        # Try intel-media-driver first; swap to intel-vaapi-driver if browsers still fail
+        intel-media-driver
+        # intel-vaapi-driver
+        libva-vdpau-driver
+      ];
+    };
+
+    # Force the iHD driver (change to "i965" if testing intel-vaapi-driver)
+    environment.sessionVariables = {
+      LIBVA_DRIVER_NAME = "iHD";
+    };
 
     # Cap charging at 80% to extend battery life. ThinkPad firmware exposes the
     # limit via charge_control_end_threshold; the udev rule re-applies it on
