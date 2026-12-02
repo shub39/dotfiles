@@ -47,19 +47,12 @@
       };
     };
 
-    services.tailscale = {
-      package = pkgs.unstable.tailscale;
-      enable = true;
-      useRoutingFeatures = "client";
-    };
-
     fileSystems."/mnt/media" = {
       device = "/dev/disk/by-uuid/98bffd2c-423a-4377-8624-867ceb60dac2";
       fsType = "ext4";
       options = [ "nofail" ];
     };
 
-    networking.firewall.trustedInterfaces = [ "tailscale0" ];
     networking.firewall.allowedTCPPorts = [ 5030 ];
 
     services.logind.settings.Login = {

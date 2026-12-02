@@ -4,16 +4,20 @@
   imports = [
     ./hardware-configuration.nix
     ../../modules/nixos/environment.nix
+    ../../modules/features/headless.nix
     ../../modules/features/immich.nix
+    ../../modules/features/tailscale.nix
   ];
 
   networking.hostName = "sylvian";
 
   my = {
     editor.enable = false;
+    headless.enable = true;
     immich.enable = true;
+    limitBootOptions.enable = true;
+    tailscale.enable = true;
     niri.enable = false;
-    gnome.enable = true;
   };
 
   # Keep the config-editing toolchain for the admin user without pulling the
@@ -38,12 +42,6 @@
     ];
   };
 
-  # Drawing apps: replace the shared flatpak desktop defaults.
-  services.flatpak.packages = [
-    "io.github.OpenToonz"
-    "org.kde.krita"
-  ];
-
   # Always-on machine: never suspend or hibernate.
   systemd.targets = {
     sleep.enable = false;
@@ -51,18 +49,6 @@
     hibernate.enable = false;
     hybrid-sleep.enable = false;
   };
-
-  programs.dconf.enable = true;
-  programs.dconf.profiles.user.databases = [
-    {
-      lockAll = true;
-      settings = {
-        "org/gnome/settings-daemon/plugins/power" = {
-          sleep-inactive-ac-type = "nothing";
-        };
-      };
-    }
-  ];
 
   # Keep en_IN: the Immich PostgreSQL data directory was initialised with this
   # locale. Changing it drops en_IN from i18n.supportedLocales and the database
@@ -88,7 +74,6 @@
       cups-filters
     ];
   };
-  programs.firefox.enable = true;
 
   # Immich data disk.
   fileSystems."/var/lib/immich" = {

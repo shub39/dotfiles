@@ -1,7 +1,9 @@
+{ config, ... }:
+
 {
   boot.loader.systemd-boot = {
     enable = true;
-    configurationLimit = 10;
+    configurationLimit = if config.my.limitBootOptions.enable then 1 else 10;
   };
 
   boot.loader.efi.canTouchEfiVariables = true;
