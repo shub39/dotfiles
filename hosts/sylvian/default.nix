@@ -80,7 +80,14 @@
     LC_TIME = "en_IN";
   };
 
-  services.printing.enable = true;
+  services.printing = {
+    enable = true;
+    drivers = with pkgs; [
+      gutenprint
+      gutenprintBin
+      cups-filters
+    ];
+  };
   programs.firefox.enable = true;
 
   # Immich data disk.
