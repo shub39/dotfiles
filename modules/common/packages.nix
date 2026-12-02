@@ -67,6 +67,7 @@ in
         nixd
         nil
         unstable.jetbrains-toolbox
+        unstable.kotlin-cli
       ]
     )
     ++ lib.optionals (!isDarwin && config.my.devTools.enable) (
