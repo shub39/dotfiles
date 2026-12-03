@@ -13,14 +13,11 @@
     hardware.graphics = {
       enable = true;
       extraPackages = with pkgs; [
-        # Try intel-media-driver first; swap to intel-vaapi-driver if browsers still fail
         intel-media-driver
-        # intel-vaapi-driver
         libva-vdpau-driver
       ];
     };
 
-    # Force the iHD driver (change to "i965" if testing intel-vaapi-driver)
     environment.sessionVariables = {
       LIBVA_DRIVER_NAME = "iHD";
     };
