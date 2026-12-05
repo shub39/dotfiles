@@ -2,11 +2,13 @@
   config,
   lib,
   pkgs,
+  inputs,
   ...
 }:
 
 let
-  inherit (pkgs.stdenv.hostPlatform) isDarwin;
+  inherit (pkgs.stdenv.hostPlatform) isDarwin system;
+  zen-browser = inputs.zen-browser.packages.${system}.default;
   # duplicated in the two original files — the only true dedupe here
   both = with pkgs; [
     neovim
@@ -37,6 +39,7 @@ let
     gnome-system-monitor
     chromium
     ledfx
+    zen-browser
   ];
   # Only meaningful on a Niri/wlroots session.
   niriDesktop = with pkgs; [
