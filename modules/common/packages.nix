@@ -67,7 +67,6 @@ in
         nixd
         nil
         unstable.jetbrains-toolbox
-        unstable.kotlin-cli
       ]
     )
     ++ lib.optionals (!isDarwin && config.my.devTools.enable) (
@@ -77,7 +76,7 @@ in
         godot
         nixfmt
         uv
-        unstable.audacity
+        audacity
       ]
     );
 }
