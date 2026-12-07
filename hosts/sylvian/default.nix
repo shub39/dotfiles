@@ -37,9 +37,13 @@
     # Intentionally passwordless.
     hashedPassword = "";
     packages = with pkgs; [
-      localsend
       obs-studio
     ];
+  };
+
+  programs.localsend = {
+    enable = true;
+    openFirewall = true;
   };
 
   # Always-on machine: never suspend or hibernate.
