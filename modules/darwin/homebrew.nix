@@ -34,6 +34,7 @@
       "vicinae"
       "jetbrains-toolbox"
       "slack"
+      "localsend"
 
       "bluesnooze"
       "utm"
