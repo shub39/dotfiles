@@ -38,6 +38,12 @@
         freeMemThreshold = 10;
         enableNotifications = true;
       };
+
+      services.avahi = {
+        enable = true;
+        nssmdns4 = true;
+        openFirewall = true;
+      };
     })
 
     (lib.mkIf config.my.gnome.enable {
