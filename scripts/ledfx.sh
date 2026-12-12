@@ -1,0 +1,1 @@
+alacritty --config-file ~/.config/dotfiles/alacritty/alacritty.toml -e nix shell nixpkgs/nixos-unstable#ledfx -c ledfx

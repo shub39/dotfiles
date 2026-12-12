@@ -38,7 +38,6 @@ let
     mpv
     gnome-system-monitor
     chromium
-    ledfx
     zen-browser
   ];
   # Only meaningful on a Niri/wlroots session.

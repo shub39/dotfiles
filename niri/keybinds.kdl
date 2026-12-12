@@ -15,7 +15,7 @@ binds {
     Mod+W { spawn "nemo"; }
     Mod+Z { spawn "zen-beta"; }
     Mod+Shift+Z { spawn "chromium"; }
-    Mod+N { spawn-sh "alacritty --config-file ~/.config/dotfiles/alacritty/alacritty.toml -e ledfx"; }
+    Mod+N { spawn "~/.config/dotfiles/scripts/ledfx.sh"; }
     Mod+B { spawn "~/.config/dotfiles/scripts/blue-light-filter.sh"; }
     Mod+O { spawn "scrcpy"; }
     Mod+Shift+O { spawn "obs" "--startrecording"; }
