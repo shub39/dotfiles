@@ -76,10 +76,8 @@ in
       with pkgs;
       [
         android-tools
-        godot
         nixfmt
         uv
-        audacity
       ]
     );
 }

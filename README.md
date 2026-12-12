@@ -35,11 +35,11 @@ the features they need instead of the full aggregator.
 | Option                 | Default | Effect                                                          |
 | ---------------------- | ------- | --------------------------------------------------------------- |
 | `my.gaming.enable`     | `true`  | Steam and gaming support                                        |
-| `my.devTools.enable`   | `true`  | Android tools, Godot, formatters, uv, audacity                  |
+| `my.devTools.enable`   | `true`  | Android tools, formatters, uv                            |
 | `my.editor.enable`     | `true`  | Zed editor and the Nix language servers (nixd, nil)             |
 | `my.laptop.enable`     | `false` | Laptop power management, ThinkPad charge cap, bluetooth         |
-| `my.homeserver.enable` | `false` | Jellyfin, qbittorrent, slskd                                  |
-| `my.tailscale.enable`  | `false` | Tailscale mesh VPN                                             |
+| `my.homeserver.enable` | `false` | Jellyfin, qbittorrent, slskd                                    |
+| `my.tailscale.enable`  | `false` | Tailscale mesh VPN                                              |
 | `my.hermes.enable`     | `false` | Hermes agent container (docker) with its web UI                 |
 | `my.immich.enable`     | `false` | Immich photo server (mount data disk at `/var/lib/immich`)      |
 | `my.niri.enable`       | `true`  | Niri compositor, `ly` display manager, and Niri-only desktop packages |
