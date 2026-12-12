@@ -45,6 +45,11 @@
         }
       );
 
+      # All my machines are named after Gods from the Hit Game "Fear and Hunger"
+      # and It's sequel "Fear and Hunger: Termina"
+      
+      # Rher is the god of Truth and Reality, A fitting name for my main machine
+      # This is my primary dev and gaming machine 
       nixosConfigurations."rher" = nixpkgs.lib.nixosSystem {
         specialArgs = { inherit inputs; };
         system = "x86_64-linux";
@@ -55,6 +60,8 @@
         ];
       };
 
+      # Gro Goroth is the God of Terror and Destruction
+      # This is currently a Thinkpad T470 that I use as a Homelab
       nixosConfigurations."gro-goroth" = nixpkgs.lib.nixosSystem {
         specialArgs = { inherit inputs; };
         system = "x86_64-linux";
@@ -65,6 +72,9 @@
         ];
       };
 
+      # Sylvian is the Godess of Love and Fertility
+      # This is an old dell vostro sff PC just used for running immich and
+      # family computer stuff
       nixosConfigurations."sylvian" = nixpkgs.lib.nixosSystem {
         specialArgs = { inherit inputs; };
         system = "x86_64-linux";
@@ -75,6 +85,8 @@
         ];
       };
 
+      # Alll-Mer is the parallel to Jesus Christ in the Funger Universe
+      # This is a Macbook Pro managed with Nix Darwin. Work Laptop
       darwinConfigurations."alll-mer" = nix-darwin.lib.darwinSystem {
         specialArgs = { inherit inputs; };
 

@@ -12,6 +12,7 @@
     dates = "weekly";
   };
 
+  # needed for jetbrain's IDE's and other programs
   programs.nix-ld = {
     enable = true;
     libraries = with pkgs; [
