@@ -1,4 +1,4 @@
-{ ... }:
+{ pkgs, ... }:
 {
   nix.gc = {
     automatic = true;
@@ -12,6 +12,31 @@
     dates = "weekly";
   };
 
-  # NixOS-only: lets dynamically linked, non-Nix binaries run.
-  programs.nix-ld.enable = true;
+  programs.nix-ld = {
+    enable = true;
+    libraries = with pkgs; [
+      stdenv.cc.cc
+      zlib
+      fuse3
+      icu
+      nss
+      openssl
+      curl
+      expat
+      libGL
+      libxkbcommon
+      wayland
+      freetype
+      fontconfig
+      alsa-lib
+      glib
+      gtk3
+      dbus
+      libX11
+      libXext
+      libXi
+      libXrender
+      libXtst
+    ];
+  };
 }
