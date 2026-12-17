@@ -39,6 +39,8 @@ let
     gnome-system-monitor
     chromium
     zen-browser
+    discord
+    telegram-desktop
   ];
   # Only meaningful on a Niri/wlroots session.
   niriDesktop = with pkgs; [
