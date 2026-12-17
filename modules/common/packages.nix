@@ -76,6 +76,7 @@ in
       with pkgs;
       [
         android-tools
+        unstable.android-cli
         nixfmt
         uv
       ]
