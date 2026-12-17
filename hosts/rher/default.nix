@@ -5,6 +5,10 @@
   ];
 
   networking.hostName = "rher";
+  
+  my = {
+    gameDev.enable = true;
+  };
 
   system.stateVersion = "26.05";
 }

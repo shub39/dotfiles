@@ -12,6 +12,7 @@ in
   options.my = {
     gaming = opt true "Steam and gaming support.";
     devTools = opt true "General development tools (Android tools, Godot, formatters, uv).";
+    gameDev = opt false "Tools for Game Development";
     editor = opt true "Zed editor and the Nix language servers (nixd, nil).";
     laptop = opt false "Laptop power management and ThinkPad charge cap.";
     homeserver = opt false "Home server services (jellyfin, qbittorrent, slskd).";

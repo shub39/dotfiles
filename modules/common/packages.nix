@@ -9,18 +9,21 @@
 let
   inherit (pkgs.stdenv.hostPlatform) isDarwin system;
   zen-browser = inputs.zen-browser.packages.${system}.default;
+
   # duplicated in the two original files — the only true dedupe here
   both = with pkgs; [
     neovim
     fastfetch
     git
   ];
+
   darwinExtra = with pkgs; [
     mkalias
     nixd
     nil
     uv
   ];
+
   linuxDesktop = with pkgs; [
     alacritty
     copyq
@@ -41,6 +44,7 @@ let
     zen-browser
     telegram-desktop
   ];
+
   # Only meaningful on a Niri/wlroots session.
   niriDesktop = with pkgs; [
     quickshell
@@ -56,6 +60,27 @@ let
     gruvbox-plus-icons
     vimix-cursors
   ];
+
+  # IDE stuff
+  editor = with pkgs; [
+    zed-editor
+    nixd
+    nil
+    unstable.jetbrains-toolbox
+  ];
+
+  # advanced dev stuff
+  devTools = with pkgs; [
+    android-tools
+    unstable.android-cli
+    nixfmt
+    uv
+  ];
+
+  gameDev = with pkgs; [
+    godot_4
+    libresprite
+  ];
 in
 {
   environment.systemPackages =
@@ -63,22 +88,8 @@ in
     ++ lib.optionals isDarwin darwinExtra
     ++ lib.optionals (!isDarwin) linuxDesktop
     ++ lib.optionals (!isDarwin && config.my.niri.enable) niriDesktop
-    ++ lib.optionals (!isDarwin && config.my.editor.enable) (
-      with pkgs;
-      [
-        zed-editor
-        nixd
-        nil
-        unstable.jetbrains-toolbox
-      ]
-    )
-    ++ lib.optionals (!isDarwin && config.my.devTools.enable) (
-      with pkgs;
-      [
-        android-tools
-        unstable.android-cli
-        nixfmt
-        uv
-      ]
-    );
+    ++ lib.optionals (!isDarwin && config.my.editor.enable) editor
+    ++ lib.optionals (!isDarwin && config.my.devTools.enable) devTools
+    ++ lib.optionals (!isDarwin && config.my.gameDev.enable) gameDev
+    ;
 }
