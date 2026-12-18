@@ -53,6 +53,9 @@ let
     wlsunset
     hyprpicker
     xwayland-satellite
+    papers
+    loupe
+    
     # look and feel
     nwg-look
     gruvbox-dark-gtk
