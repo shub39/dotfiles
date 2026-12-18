@@ -18,6 +18,7 @@
     limitBootOptions.enable = true;
     tailscale.enable = true;
     niri.enable = false;
+    printing.enable = true;
   };
 
   # Keep the config-editing toolchain for the admin user without pulling the
@@ -68,15 +69,6 @@
     LC_PAPER = "en_IN";
     LC_TELEPHONE = "en_IN";
     LC_TIME = "en_IN";
-  };
-
-  services.printing = {
-    enable = true;
-    drivers = with pkgs; [
-      gutenprint
-      gutenprintBin
-      cups-filters
-    ];
   };
 
   # Immich data disk.

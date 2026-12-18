@@ -23,5 +23,6 @@ in
     gnome = opt false "GNOME desktop environment with GDM.";
     limitBootOptions = opt false "Limit systemd-boot to a single boot configuration (generation).";
     headless = opt false "Headless server: no virtual console or monitor output, and no GUI app runtime.";
+    printing = opt false "enable printing and drivers for canon g1010 printer";
   };
 }
