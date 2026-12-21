@@ -6,6 +6,10 @@
         system = prev.stdenv.hostPlatform.system;
         config = prev.config;
       };
+      master = import inputs.nixpkgs-master {
+        system = prev.stdenv.hostPlatform.system;
+        config = prev.config;
+      };
     })
   ];
 

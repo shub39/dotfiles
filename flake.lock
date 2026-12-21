@@ -173,6 +173,22 @@
         "type": "github"
       }
     },
+    "nixpkgs-master": {
+      "locked": {
+        "lastModified": 1797820501,
+        "narHash": "sha256-RYJ3YQoBEDqgv8KGV79xRoOVIifUb8N3Fe6mIos1Mus=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "39d1f2a6f7dc1225b1b36238a997357b15e7dba5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "master",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixpkgs-unstable": {
       "locked": {
         "lastModified": 1797460341,
@@ -262,6 +278,7 @@
         "nix-flatpak": "nix-flatpak",
         "nix-homebrew": "nix-homebrew",
         "nixpkgs": "nixpkgs_2",
+        "nixpkgs-master": "nixpkgs-master",
         "nixpkgs-unstable": "nixpkgs-unstable",
         "zen-browser": "zen-browser"
       }
