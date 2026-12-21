@@ -35,6 +35,7 @@
       "jetbrains-toolbox"
       "slack"
       "localsend"
+      "android-cli"
 
       "bluesnooze"
       "utm"
