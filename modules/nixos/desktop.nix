@@ -21,6 +21,10 @@
     (lib.mkIf config.my.niri.enable {
       programs.niri.enable = true;
 
+      environment.sessionVariables = {
+        NIRI_CONFIG = "${config.users.users.shub39.home}/.config/dotfiles/niri/config.kdl";
+      };
+
       services.displayManager.ly = {
         enable = true;
         settings = {

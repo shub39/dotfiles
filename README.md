@@ -82,16 +82,12 @@ my = {
 
 ## Niri
 
-`niri/config.kdl` holds the shared configuration. Host-specific input
-settings live in `niri/hosts/`. Point `~/.config/niri/config.kdl` at the
-shared config plus the file for the current machine:
+`niri/config.kdl` holds the shared configuration. Niri is pointed at it with
+the `NIRI_CONFIG` environment variable, set in `modules/nixos/desktop.nix` when
+`my.niri.enable` is on:
 
-```kdl
-// rher
-include "~/.config/dotfiles/niri/config.kdl"
-include "~/.config/dotfiles/niri/hosts/rher.kdl"
-
-// gro-goroth
-include "~/.config/dotfiles/niri/config.kdl"
-include "~/.config/dotfiles/niri/hosts/gro-goroth.kdl"
+```nix
+environment.sessionVariables = {
+  NIRI_CONFIG = "${config.users.users.shub39.home}/.config/dotfiles/niri/config.kdl";
+};
 ```

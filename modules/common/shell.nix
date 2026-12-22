@@ -1,7 +1,6 @@
 { config, pkgs, ... }:
 
 let
-  editor = if config.my.editor.enable then "zeditor --wait" else "nvim";
   rebuild = if pkgs.stdenv.hostPlatform.isDarwin then "darwin-rebuild" else "nixos-rebuild";
 in
 {
@@ -23,7 +22,7 @@ in
   };
 
   environment.variables = {
-    EDITOR = editor;
-    VISUAL = editor;
+    EDITOR = "nvim";
+    VISUAL = "nvim";
   };
 }
