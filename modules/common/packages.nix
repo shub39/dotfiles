@@ -83,6 +83,7 @@ let
   gameDev = with pkgs; [
     godot_4
     libresprite
+    blender
   ];
 in
 {

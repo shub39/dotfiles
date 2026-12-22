@@ -53,7 +53,7 @@
       options = [ "nofail" ];
     };
 
-    networking.firewall.allowedTCPPorts = [ 5030 ];
+    networking.firewall.allowedTCPPorts = [ 5030 8130 9120 ];
 
     services.logind.settings.Login = {
       HandleLidSwitch = "ignore";
