@@ -4,13 +4,18 @@ binds {
     Mod+M { spawn-sh "alacritty --config-file ~/.config/dotfiles/alacritty/alacritty.toml -e nmtui"; }
     Mod+F1 allow-when-locked=true { spawn "brightnessctl" "set" "10%-"; }
     Mod+F2 allow-when-locked=true { spawn "brightnessctl" "set" "+10%"; }
-    XF86AudioPlay  { spawn "playerctl" "play-pause"; }
-    XF86AudioNext  { spawn "playerctl" "next"; }
-    XF86AudioPrev  { spawn "playerctl" "previous"; }
-    XF86AudioRaiseVolume { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "5%+"; }
-    XF86AudioLowerVolume { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "5%-"; }
-    Mod+A repeat=false { toggle-overview; }
 
+    XF86MonBrightnessUp allow-when-locked=true { spawn "brightnessctl" "set" "+10%"; }
+    XF86MonBrightnessDown allow-when-locked=true { spawn "brightnessctl" "set" "10%-"; }
+
+    XF86AudioMute allow-when-locked=true { spawn "wpctl" "set-mute" "@DEFAULT_AUDIO_SINK@" "toggle"; }
+    XF86AudioPlay allow-when-locked=true { spawn "playerctl" "play-pause"; }
+    XF86AudioNext allow-when-locked=true { spawn "playerctl" "next"; }
+    XF86AudioPrev allow-when-locked=true { spawn "playerctl" "previous"; }
+    XF86AudioRaiseVolume allow-when-locked=true { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "5%+"; }
+    XF86AudioLowerVolume allow-when-locked=true { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "5%-"; }
+    
+    Mod+A repeat=false { toggle-overview; }
     Mod+C { close-window; }
     Mod+W { spawn "nemo"; }
     Mod+Z { spawn "zen-beta"; }

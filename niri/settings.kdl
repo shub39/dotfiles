@@ -17,6 +17,7 @@ input {
     focus-follows-mouse max-scroll-amount="0%"
 }
 
+// My current monitor
 output "Acer Technologies ED270R S3 15250E4BD3W01" {
     mode "1920x1080@179.998"
     scale 1
@@ -27,14 +28,6 @@ output "Acer Technologies ED270R S3 15250E4BD3W01" {
 
     hot-corners {
       off
-    }
-}
-
-output "Dell Inc. DELL P2422H DQMDBJ3" {
-    mode "1920x1080@60"
-    
-    hot-corners {
-        off   
     }
 }
 
