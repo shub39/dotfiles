@@ -48,11 +48,11 @@
         "uv2nix": "uv2nix"
       },
       "locked": {
-        "lastModified": 1797932808,
-        "narHash": "sha256-mmh/mQK3SNgzdCHydEvmSEcCBbfa2vCj1gpmI1zVwO8=",
+        "lastModified": 1798017200,
+        "narHash": "sha256-jso6/08zkNsf77WLDaGMKKf3cQ6K6ZyZvHVq4sT8SFY=",
         "owner": "NousResearch",
         "repo": "hermes-agent",
-        "rev": "5cb1d70f1f2a3cef7868fcb25aa596804bc27f98",
+        "rev": "e4ff9836cc7c136ae3b430a0762396cff046e2f3",
         "type": "github"
       },
       "original": {
@@ -173,22 +173,6 @@
         "type": "github"
       }
     },
-    "nixpkgs-master": {
-      "locked": {
-        "lastModified": 1797932202,
-        "narHash": "sha256-NtE90THY5y2IfloVc93h3YJlADsqhavZZWNCUCcZKrM=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "9927fa2a0e7b885e5069efdae731a75fcc48c546",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "master",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
     "nixpkgs-unstable": {
       "locked": {
         "lastModified": 1797460341,
@@ -278,7 +262,6 @@
         "nix-flatpak": "nix-flatpak",
         "nix-homebrew": "nix-homebrew",
         "nixpkgs": "nixpkgs_2",
-        "nixpkgs-master": "nixpkgs-master",
         "nixpkgs-unstable": "nixpkgs-unstable",
         "zen-browser": "zen-browser"
       }
@@ -316,11 +299,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797908987,
-        "narHash": "sha256-2lN7wGUmg+bA0wniS91M5vK3kNhb2verflXTsNDQReU=",
+        "lastModified": 1798002116,
+        "narHash": "sha256-9jW0w9zu8jpfkimW4lPRvefMLYd8xzh6ZC0Ci0JNBMw=",
         "owner": "0xc000022070",
         "repo": "zen-browser-flake",
-        "rev": "58d2fbe5a74142e9e6cd1911bd664c87b3d82033",
+        "rev": "cb75f999cdc39fb1640c4fb54b7c70ca580adf2e",
         "type": "github"
       },
       "original": {
