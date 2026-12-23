@@ -75,7 +75,6 @@ let
   # advanced dev stuff
   devTools = with pkgs; [
     android-tools
-    master.android-cli
     nixfmt
     uv
   ];
