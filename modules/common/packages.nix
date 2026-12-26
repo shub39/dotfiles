@@ -43,6 +43,9 @@ let
     chromium
     zen-browser
     telegram-desktop
+
+    voxtype
+    wtype
   ];
 
   # Only meaningful on a Niri/wlroots session.

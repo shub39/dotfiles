@@ -28,7 +28,8 @@ binds {
     Mod+Space repeat=false { spawn "vicinae" "toggle"; }
     Mod+X { spawn "sh" "-c" "qs -c ~/.config/dotfiles/quickshell/ ipc call notifications toggle"; }
     Mod+U { spawn-sh "pkill java"; }
-    Mod+G { spawn "hyprpicker" "-a"; }
+    // TODO: Add press and release keybind in the next Niri release
+    Mod+S repeat=false { spawn "voxtype" "record" "toggle"; } 
 
     Mod+H     { focus-column-left; }
     Mod+J     { focus-window-down; }
