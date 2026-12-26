@@ -44,7 +44,7 @@ let
     zen-browser
     telegram-desktop
 
-    voxtype
+    voxtype-vulkan
     wtype
   ];
 
