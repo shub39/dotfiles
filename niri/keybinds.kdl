@@ -29,7 +29,7 @@ binds {
     Mod+X { spawn "sh" "-c" "qs -c ~/.config/dotfiles/quickshell/ ipc call notifications toggle"; }
     Mod+U { spawn-sh "pkill java"; }
     // TODO: Add press and release keybind in the next Niri release
-    Mod+S repeat=false { spawn-sh "playerctl play-pause && voxtype record toggle"; } 
+    Mod+S repeat=false { spawn-sh "playerctl pause; voxtype record toggle"; } 
 
     Mod+H     { focus-column-left; }
     Mod+J     { focus-window-down; }
