@@ -80,6 +80,7 @@ let
     android-tools
     nixfmt
     uv
+    unstable.android-cli
   ];
 
   gameDev = with pkgs; [
