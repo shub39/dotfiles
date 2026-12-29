@@ -13,6 +13,8 @@
       "wheel"
       "render"
       "video"
+      "kvm"
+      "adbusers"
     ];
   };
 }

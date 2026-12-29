@@ -16,6 +16,23 @@
   programs.nix-ld = {
     enable = true;
     libraries = with pkgs; [
+      # Android Emulator Requirements
+      libpulseaudio
+      libpng
+      nspr
+      nss
+      libdrm
+      libxcb
+      libxkbfile
+      libbsd
+      xcbutilcursor
+      xcbutilimage
+      xcbutilkeysyms
+      xcbutilrenderutil
+      xcbutilwm
+      libSM
+      libICE
+      
       stdenv.cc.cc
       zlib
       fuse3

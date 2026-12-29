@@ -40,9 +40,7 @@
     {
       formatter = forAllSystems (
         system:
-        nixpkgs.legacyPackages.${system}.nixfmt-tree.override {
-          settings.excludes = [ "**/hardware-configuration.nix" ];
-        }
+        nixpkgs.legacyPackages.${system}.nixfmt-tree
       );
 
       # All my machines are named after Gods from the Hit Game "Fear and Hunger"
