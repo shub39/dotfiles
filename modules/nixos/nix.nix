@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ config, lib, pkgs, ... }:
 {
   nix.gc = {
     automatic = true;
@@ -13,7 +13,7 @@
   };
 
   # needed for jetbrain's IDE's and other programs
-  programs.nix-ld = {
+  programs.nix-ld = lib.mkIf config.my.editor.enable {
     enable = true;
     libraries = with pkgs; [
       # Android Emulator Requirements
@@ -37,7 +37,6 @@
       zlib
       fuse3
       icu
-      nss
       openssl
       curl
       expat
