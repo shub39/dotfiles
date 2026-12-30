@@ -46,6 +46,7 @@ let
 
     voxtype-vulkan
     wtype
+    libreoffice
   ];
 
   # Only meaningful on a Niri/wlroots session.
