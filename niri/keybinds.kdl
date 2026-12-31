@@ -32,7 +32,7 @@ binds {
     Mod+U { spawn-sh "pkill java"; }
     Mod+S repeat=false { 
         press { spawn-sh "playerctl pause; voxtype record start"; }
-        release { spawn-sh "voxtype record stop; playerctl play"; }
+        release { spawn-sh "voxtype record stop"; }
     }  
 
     Mod+H     { focus-column-left; }
