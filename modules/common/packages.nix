@@ -43,6 +43,7 @@ let
     chromium
     zen-browser
     telegram-desktop
+    blueman
 
     voxtype-vulkan
     wtype
