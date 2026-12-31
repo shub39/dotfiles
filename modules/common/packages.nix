@@ -10,6 +10,16 @@ let
   inherit (pkgs.stdenv.hostPlatform) isDarwin system;
   zen-browser = inputs.zen-browser.packages.${system}.default;
 
+  kdenliveWrapped = pkgs.symlinkJoin {
+    name = "kdenlive-wrapped";
+    paths = [ pkgs.kdePackages.kdenlive ];
+    nativeBuildInputs = [ pkgs.makeWrapper ];
+    postBuild = ''
+      wrapProgram $out/bin/kdenlive \
+        --prefix LADSPA_PATH : "${pkgs.rnnoise-plugin}/lib/ladspa"
+    '';
+  };
+
   # duplicated in the two original files — the only true dedupe here
   both = with pkgs; [
     neovim
@@ -61,7 +71,7 @@ let
     xwayland-satellite
     papers
     loupe
-    
+
     # look and feel
     nwg-look
     gruvbox-dark-gtk
@@ -76,6 +86,8 @@ let
     nixd
     nil
     unstable.jetbrains-toolbox
+    kdenliveWrapped
+    libva-utils
   ];
 
   # advanced dev stuff
@@ -100,6 +112,5 @@ in
     ++ lib.optionals (!isDarwin && config.my.niri.enable) niriDesktop
     ++ lib.optionals (!isDarwin && config.my.editor.enable) editor
     ++ lib.optionals (!isDarwin && config.my.devTools.enable) devTools
-    ++ lib.optionals (!isDarwin && config.my.gameDev.enable) gameDev
-    ;
+    ++ lib.optionals (!isDarwin && config.my.gameDev.enable) gameDev;
 }

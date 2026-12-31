@@ -5,7 +5,6 @@
     enable = lib.mkDefault true;
     packages = lib.mkDefault [
       "com.github.tchx84.Flatseal"
-      "org.kde.kdenlive"
       "org.torproject.torbrowser-launcher"
       "io.github.flattool.Warehouse"
     ];
