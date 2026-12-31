@@ -15,6 +15,7 @@ let
     neovim
     fastfetch
     git
+    ripgrep
   ];
 
   darwinExtra = with pkgs; [
