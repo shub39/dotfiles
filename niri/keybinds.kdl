@@ -15,7 +15,9 @@ binds {
     XF86AudioRaiseVolume allow-when-locked=true { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "5%+"; }
     XF86AudioLowerVolume allow-when-locked=true { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "5%-"; }
     
-    Mod+A repeat=false { toggle-overview; }
+    Mod repeat=false pass-through=false { 
+        release { toggle-overview; } 
+    }
     Mod+C { close-window; }
     Mod+W { spawn "nemo"; }
     Mod+Z { spawn "zen-beta"; }
@@ -28,8 +30,10 @@ binds {
     Mod+Space repeat=false { spawn "vicinae" "toggle"; }
     Mod+X { spawn "sh" "-c" "qs -c ~/.config/dotfiles/quickshell/ ipc call notifications toggle"; }
     Mod+U { spawn-sh "pkill java"; }
-    // TODO: Add press and release keybind in the next Niri release
-    Mod+S repeat=false { spawn-sh "playerctl pause; voxtype record toggle"; } 
+    Mod+S repeat=false { 
+        press { spawn-sh "playerctl pause; voxtype record start"; }
+        release { spawn-sh "voxtype record stop; playerctl play"; }
+    }  
 
     Mod+H     { focus-column-left; }
     Mod+J     { focus-window-down; }
