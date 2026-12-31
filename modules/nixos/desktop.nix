@@ -25,7 +25,10 @@ in
     }
 
     (lib.mkIf config.my.niri.enable {
-      programs.niri.enable = true;
+      programs.niri = {
+        enable = true;
+        package = pkgs.unstable.niri;
+      };
 
       environment.systemPackages = [ voxtypeQuickshell ];
 
