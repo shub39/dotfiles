@@ -50,7 +50,7 @@ let
     easyeffects
     baobab
     mpv
-    gnome-system-monitor
+    mission-center
     chromium
     zen-browser
     telegram-desktop
